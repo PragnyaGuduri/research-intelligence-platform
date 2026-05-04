@@ -17,3 +17,5 @@ outputs/
 *.egg-info/
 dist/
 build/
+# Streamlit secrets — NEVER upload
+.streamlit/secrets.toml

@@ -4,6 +4,12 @@ from groq import Groq
 from modules.vector_store import VectorStore
 
 load_dotenv()
+import streamlit as st
+if "GROQ_API_KEY" not in os.environ:
+    try:
+        os.environ["GROQ_API_KEY"] = st.secrets["GROQ_API_KEY"]
+    except:
+        pass
 
 class QAEngine:
     def __init__(self, vector_store: VectorStore):
