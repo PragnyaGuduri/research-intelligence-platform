@@ -1,0 +1,19 @@
+# API keys — NEVER upload this
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Uploaded papers (personal files)
+data/uploaded_papers/
+
+# Vector store (too large)
+outputs/
+
+# Anaconda
+*.egg-info/
+dist/
+build/
